@@ -42,6 +42,8 @@ The active window border fades from a warm rim (`#F2E9E5` at 60% opacity) to pet
 
 Seven 6144 × 3456 WebP Q100 stills (25.7 MB total), each with a 5-second intro and a 10-second loop, both in 3840 × 2160 HEVC at 60 fps. Omarchy matches the still, intro and loop by name, e.g. `4-samurai.webp` and `4-samurai.mp4`.
 
+![Sumi wallpapers – Gravity, Dragon, Pianist, Samurai, Staircase, Train and Smoke Giant](wallpapers.jpg)
+
 | # | Scene | Still | Motion |
 |---:|---|---|---|
 | 1 | Gravity | [1-gravity.webp](backgrounds/1-gravity.webp) | [Intro](backgrounds/intros/1-gravity.mp4) · [Loop](backgrounds/loops/1-gravity.mp4) |
