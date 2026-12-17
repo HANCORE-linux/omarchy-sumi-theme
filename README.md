@@ -58,4 +58,6 @@ Seven 6144 × 3456 WebP Q100 stills (25.7 MB total), each with a 5-second intro 
 
 ## License
 
-MIT
+[MIT License](LICENSE) © 2026 [HANCORE-linux](https://github.com/HANCORE-linux)
+
+The MIT License covers the entire Sumi theme, including the code, configuration files, documentation, wallpapers, intro and loop videos, and `preview.png`.
