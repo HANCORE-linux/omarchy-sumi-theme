@@ -36,7 +36,7 @@ Cycle wallpapers with `Super + Ctrl + W` or `omarchy theme bg next`.
 
 [colors.toml](colors.toml) defines the ANSI colors and their named roles. Selected text uses `#EEF1F0` on `#2B3030`. The silver accent is `#C4D0D3`.
 
-The active window border fades from a warm rim (`#F2E9E5` at 60% opacity) to petrol (`#425759`) along the sides. [hyprland.lua](hyprland.lua) sets windows tagged `transparent-window` to 94% opacity, including when unfocused.
+The standard install uses a warm active window border (`#F2E9E5` at 60% opacity) on all four sides. The linked custom install keeps this color at the top and bottom and fades to petrol (`#425759`) along the sides. Its [hyprland.lua](hyprland.lua) sets windows tagged `transparent-window` to 94% opacity, including when unfocused.
 
 ## Wallpapers
 

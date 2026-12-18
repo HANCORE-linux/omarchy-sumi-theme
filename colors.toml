@@ -53,6 +53,6 @@ color13 = "#CADDD2"
 color14 = "#9DD7D2"
 color15 = "#EEF1F0"
 
-# Petrol border with a warm rim
-hyprland_active_border = "rgba(F2E9E599) rgb(425759) rgb(425759) rgb(425759) rgb(425759) rgb(425759) rgb(425759) rgb(425759) rgba(F2E9E599) 90deg"
+# Standard install uses the warm rim from the custom hyprland.lua on all sides.
+hyprland_active_border = "rgba(F2E9E599)"
 hyprland_inactive_border = "rgb(1F2930)"
