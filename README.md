@@ -25,7 +25,7 @@ Cycle wallpapers with `Super + Ctrl + W` or `omarchy theme bg next`.
 
 | ANSI | Role | Normal | ANSI | Bright / muted |
 |---|---|---|---|---|
-| 00 | Deep ink / Sage ash | `#020202` | 08 | `#7F908C` |
+| 00 | Deep ink / Sage ash | `#030706` | 08 | `#7F908C` |
 | 01 | Error · Cream white | `#FEF9EA` | 09 | `#FFFCF5` |
 | 02 | Success · Celadon | `#A1CEBC` | 10 | `#B6E3D1` |
 | 03 | Warning · Steel blue | `#697D94` | 11 | `#7C90A8` |

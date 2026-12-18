@@ -2,10 +2,10 @@
 mode = "dark"
 
 # Surfaces and selection
-background = "#020202"
-dark_background = "#010101"
+background = "#030706"
+dark_background = "#010403"
 darker_background = "#000000"
-lighter_background = "#101415"
+lighter_background = "#0E1514"
 selection = "#2B3030"
 selection_foreground = "#EEF1F0"
 
@@ -36,7 +36,7 @@ bright_magenta = "#CADDD2"
 bright_cyan = "#9DD7D2"
 
 # ANSI 00–15 · keep in sync with the named roles above
-color00 = "#020202"
+color00 = "#030706"
 color01 = "#FEF9EA"
 color02 = "#A1CEBC"
 color03 = "#697D94"

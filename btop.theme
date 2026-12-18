@@ -1,5 +1,5 @@
 # Sumi · silver, steel blue and silver mint
-theme[main_bg]="#020202"
+theme[main_bg]="#030706"
 theme[main_fg]="#D5DAD9"
 theme[title]="#EEF1F0"
 theme[hi_fg]="#9FB4C6"
@@ -19,12 +19,12 @@ theme[div_line]="#425759"
 # Process selection, tracking and status
 theme[selected_bg]="#2B3030"
 theme[selected_fg]="#EEF1F0"
-theme[followed_bg]="#101415"
+theme[followed_bg]="#0E1514"
 theme[followed_fg]="#CADDD2"
 theme[proc_pause_bg]="#FEF9EA"
 theme[proc_follow_bg]="#B5C8BD"
 theme[proc_banner_bg]="#9FB4C6"
-theme[proc_banner_fg]="#020202"
+theme[proc_banner_fg]="#030706"
 
 # CPU and temperature
 theme[cpu_start]="#697D94"

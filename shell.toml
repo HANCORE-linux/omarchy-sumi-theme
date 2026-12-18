@@ -1,7 +1,7 @@
 # Sumi · shell surfaces
 
 [bar]
-background       = "#020202"
+background       = "#030706"
 background-alpha = 0.94
 text             = "#D5DAD9"
 active           = "#FEF9EA"
@@ -49,7 +49,7 @@ scale-with-font = true
 base-size = 12
 
 [popups]
-background       = "#020202"
+background       = "#030706"
 background-alpha = 0.95
 text             = "#D5DAD9"
 border           = "hyprland.active-border"
@@ -57,14 +57,14 @@ border-alpha     = 1.0
 border-width     = 2
 
 [tooltip]
-background       = "#101415"
+background       = "#0E1514"
 background-alpha = 0.97
 text             = "#D5DAD9"
 border           = "#485965"
 border-alpha     = 0.90
 
 [notifications]
-background       = "#020202"
+background       = "#030706"
 background-alpha = 0.95
 text             = "#D5DAD9"
 border           = "hyprland.active-border"
@@ -73,7 +73,7 @@ border-width     = 2
 countdown        = "#C6B39F"
 
 [launcher]
-background                = "#020202"
+background                = "#030706"
 background-alpha          = 0.95
 text                      = "#D5DAD9"
 border                    = "hyprland.active-border"
@@ -89,7 +89,7 @@ selected-border-width     = 0
 selected-border-alpha     = 0.0
 
 [menu]
-background                = "#020202"
+background                = "#030706"
 background-alpha          = 0.95
 text                      = "#D5DAD9"
 border                    = "hyprland.active-border"
@@ -105,7 +105,7 @@ selected-border-width     = 0
 selected-border-alpha     = 0.0
 
 [polkit]
-background       = "#020202"
+background       = "#030706"
 background-alpha = 0.96
 text             = "#D5DAD9"
 text-error       = "#FEF9EA"
@@ -117,7 +117,7 @@ scrim-alpha      = 0.58
 accent           = "#C4D0D3"
 
 [lock]
-background       = "#020202"
+background       = "#030706"
 background-alpha = 0.86
 text             = "#D5DAD9"
 placeholder      = "#7F908C"
